@@ -1,0 +1,5 @@
+:root{color-scheme:light dark;font:15px system-ui,sans-serif;background:#112a30;color:#f1faf6}
+body{margin:0;min-width:275px;padding:20px} header{display:flex;gap:12px;align-items:center;margin-bottom:16px} header img{width:48px;height:48px}
+h1{font-size:21px;margin:0} p{margin:6px 0;color:#a8c5bd} label{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-top:1px solid #34514f}
+small{display:block;color:#a8c5bd;margin-top:5px} input{accent-color:#9ce5c8;width:24px;height:24px} a{display:block;background:#9ce5c8;color:#112a30;font-weight:700;text-decoration:none;text-align:center;border-radius:10px;padding:12px;margin:8px 0}
+.note{font-size:12px;line-height:1.5} #status{min-height:20px;font-size:12px}

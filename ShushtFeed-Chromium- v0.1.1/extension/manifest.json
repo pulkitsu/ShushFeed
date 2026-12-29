@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Quiet Feed",
+  "version": "0.1.1",
+  "description": "Keep regular YouTube videos in your own signed-in feed; hide Shorts and community surfaces locally.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*",
+        "https://youtube.com/*"
+      ],
+      "css": [
+        "filter.css"
+      ],
+      "js": [
+        "rules.js",
+        "filter.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "action": {
+    "default_title": "Quiet Feed settings",
+    "default_popup": "settings.html",
+    "default_icon": {
+      "16": "icon-16.png",
+      "32": "icon-32.png",
+      "48": "icon-48.png"
+    }
+  }
+}

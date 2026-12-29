@@ -1,0 +1,11 @@
+{
+  "name": "quiet-feed-chromium",
+  "version": "0.1.1",
+  "private": true,
+  "scripts": {
+    "test": "node tests/manifest.test.cjs && node tests/rules.test.cjs && node tests/dom.test.cjs && node tests/settings.test.cjs && node tests/disabled.test.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0"
+  }
+}

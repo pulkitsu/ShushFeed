@@ -1,0 +1,23 @@
+/* Only activated on YouTube, and reversible via the add-on settings. */
+html[data-qf-active="true"] [data-qf-hidden="true"],
+html[data-qf-active="true"] :is(
+  ytd-reel-shelf-renderer, ytm-reel-shelf-renderer,
+  ytd-reel-item-renderer, ytm-reel-item-renderer,
+  ytm-shorts-lockup-view-model, ytd-shorts-lockup-view-model,
+  yt-shorts-lockup-view-model, ytm-shorts-shelf-renderer,
+  ytd-shorts-shelf-renderer,
+  ytd-rich-shelf-renderer[is-shorts],
+  ytd-post-renderer, ytm-post-renderer,
+  ytd-backstage-post-renderer, ytm-backstage-post-renderer,
+  ytd-backstage-post-thread-renderer, ytm-backstage-post-thread-renderer,
+  ytd-shared-post-renderer, ytm-shared-post-renderer,
+  ytd-community-post-renderer, ytm-community-post-renderer,
+  post-renderer, ytd-post-shelf-renderer, ytm-post-shelf-renderer
+) { display: none !important; }
+
+html[data-qf-active="true"][data-qf-comments="true"] :is(
+  ytd-comments, ytm-comments, ytm-comment-section-renderer,
+  ytm-comments-entry-point, ytd-comments-entry-point-header-renderer,
+  ytm-comments-entry-point-header-renderer,
+  ytm-engagement-panel-section-list-renderer[target-id*="comment"]
+) { display: none !important; }
