@@ -1,4 +1,4 @@
-# Quiet Feed 0.1.1 — Chromium desktop edition
+# Shush Feed 0.1.1 — Chromium desktop edition
 
 Keep your real signed-in YouTube recommendations, hide Shorts and community posts, and optionally hide comments. This is a local Manifest V3 extension for modern Opera, Chrome, Brave and Edge desktop browsers. The original Firefox and Android deliverables are unchanged.
 
