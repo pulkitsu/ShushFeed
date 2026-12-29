@@ -1,5 +1,7 @@
 # Shush Feed 0.1.1 — Chromium desktop edition
 
+<img width="2816" height="1408" alt="shushfeed" src="https://github.com/user-attachments/assets/08911731-4461-4b7f-8469-d3549cf8dde7" />
+
 Keep your real signed-in YouTube recommendations, hide Shorts and community posts, and optionally hide comments. This is a local Manifest V3 extension for modern Opera, Chrome, Brave and Edge desktop browsers. The original Firefox and Android deliverables are unchanged.
 
 ## Install on Opera (Windows)
